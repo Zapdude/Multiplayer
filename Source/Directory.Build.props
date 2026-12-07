@@ -1,8 +1,8 @@
 <Project>
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
-    <RimWorldRefVersion>1.7.4985-unstable</RimWorldRefVersion>
-    <MultiplayerHarmonyVersion>3.0.0-rc.3</MultiplayerHarmonyVersion>
+    <RimWorldRefVersion>1.7.5028</RimWorldRefVersion>
+    <MultiplayerHarmonyVersion>3.0.0-rc.10</MultiplayerHarmonyVersion>
     <DefaultItemExcludesInProjectFolder>$(DefaultItemExcludesInProjectFolder);**/bin/**;**/obj/**</DefaultItemExcludesInProjectFolder>
     <!-- Fail restore/build on known-vulnerable NuGet packages instead of only warning. -->
     <NuGetAudit>true</NuGetAudit>
